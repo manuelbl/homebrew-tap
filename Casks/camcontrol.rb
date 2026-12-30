@@ -1,6 +1,6 @@
 cask "camcontrol" do
-  version "1.0.1"
-  sha256 "ba88a770d9534225419b2a69d254157daa6a7711d7a421971ec864b374e6b306"
+  version "1.0.2"
+  sha256 "9d983fd3925ce8f225d08d4a9e5fe20744f89e472eb95224cf3cda756883f93f"
 
   url "https://github.com/manuelbl/CamControl/releases/download/v#{version}/CamControl-#{version}.dmg"
   name "CamControl"
